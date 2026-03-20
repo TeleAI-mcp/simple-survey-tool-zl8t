@@ -1,2 +1,3 @@
-# simple-survey-tool-zl8t
-Automated issue comment bot repository
+# Simple Survey Tool Zl8T
+
+Automated issue comment bot repository.
